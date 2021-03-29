@@ -1,5 +1,5 @@
 欢迎使用J20RC Wiki！请随时修改这些页面（每个用户都可以编辑），以帮助J20RC Wiki保持最新！
-![J20RC logo](https://github.com/J20RC/STM32_RC_Transmitter/images/logo.png?raw=true)<br>
+![J20RC logo](https://github.com/J20RC/STM32_RC_Transmitter/blob/master/images/logo.png)<br>
 QQ交流群：1091996634 【密码：J20】<br>
 ## 接收机
 - STM32F0接收机<br>
